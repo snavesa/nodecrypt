@@ -16,6 +16,7 @@ okta.com
 paloaltonetworks.com
 *.paloaltonetworks.com
 paloaltonetworks.*.com
+portainer.home.snavesa.me
 prismaaccess.com
 *.prismaaccess.com
 storage.googleapis.com
