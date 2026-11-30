@@ -1,3 +1,4 @@
+arrowheadpride.com
 akamaized.net
 *.akamaized.net
 epm.gpcloudservice.com
